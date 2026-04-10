@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Hamburgueria</string>
+    <string name="menos">-</string>
+    <string name="mais">+</string>
+</resources>
